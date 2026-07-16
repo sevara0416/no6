@@ -1,8 +1,8 @@
 from rest_framework.serializers import ModelSerializer
-from .models import Product
+from .models import HospitalDoctor
 
-class ProductSerializer(ModelSerializer):
+class HospitalDoctorSerializers(ModelSerializer):
     class Meta:
-        model= Product
-        fields=["id","name","price","descriptions","created_at"]
+        model= HospitalDoctor
+        fields=["id","full_name","tajtiba","phone","created_at"]
         read_only_fields= ["id","created_at"]
