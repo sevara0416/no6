@@ -1,4 +1,11 @@
 from django.db import models
+from django.contrib.auth.models import AbstractUser
+from django.utils.text import slugify
+
+class CustomUser(AbstractUser):
+    name=models.CharField(max_length=50, blank=False, null=False)
+    age=models.PositiveIntegerField(blank=True, default=18)
+    phone_number=models.CharField(max_length=20, blank=False)
 
 # Create your models here.
 class HospitalDoctor(models.Model):
